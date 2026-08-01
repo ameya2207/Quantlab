@@ -1,19 +1,69 @@
 # QuantLab
 
-QuantLab is a Python project skeleton for quantitative trading research, backtesting, and analytics.
+A modular quantitative research framework for developing, testing, optimizing, and deploying systematic trading strategies.
 
-## Project Structure
+## Features
 
-- `quantlab/` - Core package and submodules
-- `datasets/` - Raw, processed, and cached datasets
-- `reports/` - Backtest results, analytics, and exports
-- `notebooks/` - Experimental notebooks and research
-- `tests/` - Unit and integration test stubs
-- `scripts/` - Utility scripts for data, backtesting, and optimization
-- `docs/` - Documentation and developer guides
+- Historical data ingestion
+- Indicator engine
+- Feature pipeline
+- Strategy framework
+- Backtesting engine
+- Portfolio simulation
+- Risk management
+- Performance analytics
+- Walk-forward optimization
+- Paper trading
+- Broker integrations
 
-## Getting Started
+## Roadmap
 
-1. Create a Python virtual environment.
-2. Install dependencies from `requirements.txt`.
-3. Review the package structure and add implementation code.
+- [x] Project Skeleton
+- [ ] Data Layer
+- [ ] Indicator Engine
+- [ ] Feature Pipeline
+- [ ] Backtesting Engine
+- [ ] Risk Management
+- [ ] Portfolio Engine
+- [ ] Analytics
+- [ ] Optimization
+- [ ] Paper Trading
+- [ ] Broker Integration
+
+## Architecture
+
+See `docs/architecture.md`# QuantLab
+
+A modular quantitative research framework for developing, testing, optimizing, and deploying systematic trading strategies.
+
+## Features
+
+- Historical data ingestion
+- Indicator engine
+- Feature pipeline
+- Strategy framework
+- Backtesting engine
+- Portfolio simulation
+- Risk management
+- Performance analytics
+- Walk-forward optimization
+- Paper trading
+- Broker integrations
+
+## Roadmap
+
+- [x] Project Skeleton
+- [ ] Data Layer
+- [ ] Indicator Engine
+- [ ] Feature Pipeline
+- [ ] Backtesting Engine
+- [ ] Risk Management
+- [ ] Portfolio Engine
+- [ ] Analytics
+- [ ] Optimization
+- [ ] Paper Trading
+- [ ] Broker Integration
+
+## Architecture
+
+See `docs/architecture.md`
